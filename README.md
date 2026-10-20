@@ -1,61 +1,33 @@
-# <div align="center">👋 Hi, I'm Ibrahim Ali <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></div>
+# Ibrahim Ali
 
-<div align="center">
-  <h3>Passionate Software Engineer</h3>
-  <img src="https://komarev.com/ghpvc/?username=ibrahimmalii&label=Profile%20views&color=0e75b6&style=flat" alt="ibrahimmalii" />
-</div>
+**Senior Backend Engineer · PHP & Laravel** · Cairo, Egypt
 
----
+I build backend systems that move money and data reliably: payments, billing, integrations and the queues, caches and databases behind them. 5+ years with PHP and Laravel, plus the Docker, Kubernetes and CI/CD work it takes to run them in production.
 
-## 🚀 About Me
+## What I work on
 
-- 🌱 Learning **Golang**
-- 💬 Ask me about **PHP, Laravel, JS, NodeJs, MySQL, Mongodb, OOP, Docker**
-- 📫 Reach me at: **eng.ibrahimmalii@gmail.com**
-- 📄 [My Resume](https://drive.google.com/file/d/1E3wx4S5C1JvMHVG1DD7hisrQudg9kEuv/view?usp=sharing)
+- **Fuel payment and fleet platform** at PetroApp: Laravel services used by fuel stations in Saudi Arabia, Thailand, Nigeria and Egypt. Fraud-resistant transactions, fuel consumption monitoring, e-invoicing for tax compliance.
+- **Tamreena**, my own gym management SaaS (Laravel, multi-tenant). Face ID check-in at the door, live with 10 gyms since April 2026. I designed, built and run it.
+- **Before that:** marketplace backends (Mstaml), payment gateway and shipping integrations, Laravel on Docker and Kubernetes with Terraform and GitOps.
 
----
+## Tech
 
-## 🤝 Connect with Me
+- **Backend:** PHP 8, Laravel, Livewire, Node.js, REST APIs, queues, multi-tenancy
+- **Data:** MySQL, MongoDB, Redis
+- **DevOps:** Docker, Kubernetes, Terraform, Jenkins, GitLab CI, ArgoCD, Datadog, Grafana
+- **Integrations:** Stripe, Paymob, PayPal, Mailchimp, Mandrill, USPS
+- **Frontend:** Vue.js, Angular, TypeScript
 
-<div align="center">
-  
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/_ibrahimmalii)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ibrahimmalii)
+## Selected public projects
 
-</div>
+- [studio](https://github.com/ibrahimmalii/studio): Laravel API for time tracking and projects, with Passport auth, an EAV model for dynamic attributes and flexible filtering
+- [tenancy-basics](https://github.com/ibrahimmalii/tenancy-basics): multi-tenancy patterns in Laravel
+- [task-manager](https://github.com/ibrahimmalii/task-manager): Laravel task manager running on Docker
+- [micro-mvc-framework](https://github.com/ibrahimmalii/micro-mvc-framework): a small MVC framework in plain PHP, to understand what Laravel does under the hood
+- [k8s](https://github.com/ibrahimmalii/k8s): Kubernetes setups and experiments
 
----
+Most of my production work is in private repositories.
 
-## 🛠️ My Tech Stack
+## Contact
 
-<div align="center">
-
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vue.js&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Unit Testing](https://img.shields.io/badge/Unit_Testing-14161A?style=for-the-badge&logo=testing-library&logoColor=white)
-![API Tools](https://img.shields.io/badge/API_Tools-0056B3?style=for-the-badge&logo=postman&logoColor=white)
-![Server Management](https://img.shields.io/badge/Server_Management-000000?style=for-the-badge&logo=server-fault&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-</div>
-
----
-
-<div align="center">
-  
-  ![Quote](https://github-readme-quotes-bay.vercel.app/quote?theme=dark)
-  
-</div>
+[LinkedIn](https://www.linkedin.com/in/ibrahimmalii) · eng.ibrahimmalii@gmail.com
