@@ -4,11 +4,16 @@
 
 I build backend systems that move money and data reliably: payments, billing, integrations and the queues, caches and databases behind them. 5+ years with PHP and Laravel, plus the Docker, Kubernetes and CI/CD work it takes to run them in production.
 
-## What I work on
+## Selected work
 
-- **Fuel payment and fleet platform** at PetroApp: Laravel services used by fuel stations in Saudi Arabia, Thailand, Nigeria and Egypt. Fraud-resistant transactions, fuel consumption monitoring, e-invoicing for tax compliance.
-- **Tamreena**, my own gym management SaaS (Laravel, multi-tenant). Face ID check-in at the door, live with 10 gyms since April 2026. I designed, built and run it.
-- **Before that:** marketplace backends (Mstaml), payment gateway and shipping integrations, Laravel on Docker and Kubernetes with Terraform and GitOps.
+A sample of what I've built, by domain:
+
+- **Subscription billing for publishers:** worked on a multi-tenant Laravel platform covering renewals, invoicing, refunds, taxes and payment methods. Built print fulfillment and postal address processing, a support ticket center, webhooks, large data exports, and email marketing and CRM integrations.
+- **Fuel payments and fleet management:** worked on Laravel services used by fuel stations across several countries, covering fraud-resistant transactions, fuel consumption monitoring and e-invoicing for tax compliance.
+- **Marketplaces and e-commerce:** built marketplace backends with payment gateway and shipping integrations.
+- **Infrastructure:** ran Laravel on Docker and Kubernetes with Terraform and GitOps.
+
+**My own product:** Tamreena, a multi-tenant gym management SaaS with Face ID check-in at the door, live with 10 gyms since April 2026. I designed, built and run it.
 
 ## Tech
 
